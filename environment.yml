@@ -1,0 +1,8 @@
+# Angular development environment for macOS (Apple Silicon and Intel)
+
+name: angular.env.1
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - nodejs>=24.15,<25 # Angular 22 needs ^22.22.3, ^24.15.0 or >=26; npm is included
