@@ -14,9 +14,7 @@ if ! conda env list | awk '{print $1}' |  grep -qF "$ENV_NAME"; then
 fi
 
 conda activate $ENV_NAME
-# Install Angular CLI if it
+# Install Angular CLI if it is missing
 if [[ ! -x "$CONDA_PREFIX/bin/ng" ]]; then
   npm install -g --prefix $CONDA_PREFIX $ANGULAR_CLI
 fi
-
- #conda env list | awk '{print $1}' |  grep -xF "$ENV_NAME"
